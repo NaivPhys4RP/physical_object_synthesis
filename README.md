@@ -10,7 +10,7 @@ Each synthesized object is exported as a self-contained, CRAM-compatible **Pytho
 
 ```text
 physical_object_synthesis/
-├── <object_name>/              # Self-contained object Python package (e.g., tube/)
+├── src/<object_name>/          # Self-contained object Python package (e.g., tube/)
 │   ├── __init__.py             # Package entry point & load_model()
 │   ├── model.py                # Full kino-dynamic object assembly
 │   ├── definition.py           # Parts & links
