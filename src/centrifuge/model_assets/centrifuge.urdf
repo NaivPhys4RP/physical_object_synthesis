@@ -1,0 +1,3390 @@
+<?xml version="1.0" ?>
+<robot name="articulated_centrifuge">
+
+<link name="map"/>
+
+<joint name="map_joint" type="fixed">
+  <parent link="map"/>
+  <child link="centrifuge_base"/>
+</joint>
+
+  <link name="centrifuge_base">
+    <visual>
+      <origin xyz="-0.03000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.23000000 0.21500000 0.10000000"/>
+      </geometry>
+      <material name="base_material">
+        <color rgba="0.86000000 0.87000000 0.82000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.03000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.23000000 0.21500000 0.10000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.05250000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.29000000 0.21500000 0.00500000"/>
+      </geometry>
+      <material name="trim_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.05250000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.29000000 0.21500000 0.00500000"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="5.00000000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.08500000 0.00000000 -0.05000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <mesh filename="package://cram2_robauditor/resources/centrifuge_front_pad.stl"/>
+      </geometry>
+      <material name="pad_material">
+        <color rgba="0.86000000 0.87000000 0.82000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.08500000 0.00000000 -0.05000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <mesh filename="package://cram2_robauditor/resources/centrifuge_front_pad.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- 2026-10-14: button pad (pad_layer, its pose and size) and all buttons / displays measured from the camera
+       (rectified pad images of open_centrifuge, open_centrifuge2, open_centrifuge3). See CHANGES_2026-10-14.md.
+       Originals: centrifuge.urdf.orig_2026-10-14, centrifuge_front_pad.stl.orig_2026-10-14 -->
+  <link name="pad_layer">
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.00200000 0.13700000 0.05800000"/>
+      </geometry>
+      <material name="pad_layer_mat">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.00100000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="pad_layer_joint" type="fixed">
+    <parent link="centrifuge_base"/>
+    <child link="pad_layer"/>
+    <origin xyz="0.11026881 -0.00265394 0.03075238" rpy="0.00000000 -0.89220797 0.00000000"/>
+  </joint>
+  <link name="pad_btn_top_1">
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.00200000 0.01175000 0.01850000"/>
+      </geometry>
+      <material name="pad_btn_top_1_mat">
+        <color rgba="0.95000000 0.95000000 0.95000000 1.00000000"/>
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.00100000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="pad_btn_top_1_joint" type="fixed">
+    <parent link="pad_layer"/>
+    <child link="pad_btn_top_1"/>
+    <origin xyz="0.00002000 -0.05175000 -0.01250000" rpy="0.00000000 0.00000000 0.00000000"/>
+  </joint>
+  <link name="pad_btn_top_2">
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.00200000 0.01150000 0.01825000"/>
+      </geometry>
+      <material name="pad_btn_top_2_mat">
+        <color rgba="0.95000000 0.95000000 0.95000000 1.00000000"/>
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.00100000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="pad_btn_top_2_joint" type="fixed">
+    <parent link="pad_layer"/>
+    <child link="pad_btn_top_2"/>
+    <origin xyz="0.00002000 -0.03650000 -0.01275000" rpy="0.00000000 0.00000000 0.00000000"/>
+  </joint>
+  <link name="pad_dsp_top">
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.00200000 0.03775000 0.01825000"/>
+      </geometry>
+      <material name="pad_dsp_top_mat">
+        <color rgba="0.00000000 0.00000000 0.00000000 1.00000000"/>
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.00100000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="pad_dsp_top_joint" type="fixed">
+    <parent link="pad_layer"/>
+    <child link="pad_dsp_top"/>
+    <origin xyz="0.00002000 -0.04362500 0.01225000" rpy="0.00000000 0.00000000 0.00000000"/>
+  </joint>
+  <link name="pad_btn_mid_1">
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.00200000 0.01175000 0.01825000"/>
+      </geometry>
+      <material name="pad_btn_mid_1_mat">
+        <color rgba="0.95000000 0.95000000 0.95000000 1.00000000"/>
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.00100000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="pad_btn_mid_1_joint" type="fixed">
+    <parent link="pad_layer"/>
+    <child link="pad_btn_mid_1"/>
+    <origin xyz="0.00002000 -0.00450000 -0.01312500" rpy="0.00000000 0.00000000 0.00000000"/>
+  </joint>
+  <link name="pad_btn_mid_2">
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.00200000 0.01175000 0.01825000"/>
+      </geometry>
+      <material name="pad_btn_mid_2_mat">
+        <color rgba="0.95000000 0.95000000 0.95000000 1.00000000"/>
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.00100000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="pad_btn_mid_2_joint" type="fixed">
+    <parent link="pad_layer"/>
+    <child link="pad_btn_mid_2"/>
+    <origin xyz="0.00002000 0.01075000 -0.01337500" rpy="0.00000000 0.00000000 0.00000000"/>
+  </joint>
+  <link name="pad_dsp_mid">
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.00200000 0.02675000 0.01800000"/>
+      </geometry>
+      <material name="pad_dsp_mid_mat">
+        <color rgba="0.00000000 0.00000000 0.00000000 1.00000000"/>
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.00100000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="pad_dsp_mid_joint" type="fixed">
+    <parent link="pad_layer"/>
+    <child link="pad_dsp_mid"/>
+    <origin xyz="0.00002000 0.00362500 0.01175000" rpy="0.00000000 0.00000000 0.00000000"/>
+  </joint>
+  <link name="pad_btn_bot_1">
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.00200000 0.01150000 0.01850000"/>
+      </geometry>
+      <material name="pad_btn_bot_1_mat">
+        <color rgba="0.95000000 0.95000000 0.95000000 1.00000000"/>
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.00100000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="pad_btn_bot_1_joint" type="fixed">
+    <parent link="pad_layer"/>
+    <child link="pad_btn_bot_1"/>
+    <origin xyz="0.00002000 0.03300000 0.01175000" rpy="0.00000000 0.00000000 0.00000000"/>
+  </joint>
+  <link name="pad_btn_bot_2">
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.00200000 0.01200000 0.01850000"/>
+      </geometry>
+      <material name="pad_btn_bot_2_mat">
+        <color rgba="0.95000000 0.95000000 0.95000000 1.00000000"/>
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.00100000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="pad_btn_bot_2_joint" type="fixed">
+    <parent link="pad_layer"/>
+    <child link="pad_btn_bot_2"/>
+    <origin xyz="0.00002000 0.03250000 -0.01375000" rpy="0.00000000 0.00000000 0.00000000"/>
+  </joint>
+  <link name="pad_btn_bot_3">
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.00200000 0.01850000 0.01750000"/>
+      </geometry>
+      <material name="pad_btn_bot_3_mat">
+        <color rgba="0.01000000 0.20000000 0.20000000 1.00000000"/>
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.00100000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="pad_btn_bot_3_joint" type="fixed">
+    <parent link="pad_layer"/>
+    <child link="pad_btn_bot_3"/>
+    <origin xyz="0.00002000 0.05312500 0.01075000" rpy="0.00000000 0.00000000 0.00000000"/>
+  </joint>
+  <link name="pad_btn_bot_4">
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.00200000 0.01850000 0.01750000"/>
+      </geometry>
+      <material name="pad_btn_bot_4_mat">
+        <color rgba="0.30000000 0.00000000 0.00000000 1.00000000"/>
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.00100000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="pad_btn_bot_4_joint" type="fixed">
+    <parent link="pad_layer"/>
+    <child link="pad_btn_bot_4"/>
+    <origin xyz="0.00002000 0.05225000 -0.01450000" rpy="0.00000000 0.00000000 0.00000000"/>
+  </joint>
+  <link name="neck">
+    <visual>
+      <origin xyz="0.10750000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.10750000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.10543442 0.02097221 0.00000000" rpy="0.00000000 0.00000000 1.76714587"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.10543442 0.02097221 0.00000000" rpy="0.00000000 0.00000000 1.76714587"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.09931705 0.04113847 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.09931705 0.04113847 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.08938298 0.05972380 0.00000000" rpy="0.00000000 0.00000000 2.15984495"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.08938298 0.05972380 0.00000000" rpy="0.00000000 0.00000000 2.15984495"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.07601398 0.07601398 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.07601398 0.07601398 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.05972380 0.08938298 0.00000000" rpy="0.00000000 0.00000000 2.55254403"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.05972380 0.08938298 0.00000000" rpy="0.00000000 0.00000000 2.55254403"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.04113847 0.09931705 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.04113847 0.09931705 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.02097221 0.10543442 0.00000000" rpy="0.00000000 0.00000000 2.94524311"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.02097221 0.10543442 0.00000000" rpy="0.00000000 0.00000000 2.94524311"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.10750000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.10750000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.02097221 0.10543442 0.00000000" rpy="0.00000000 0.00000000 3.33794219"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.02097221 0.10543442 0.00000000" rpy="0.00000000 0.00000000 3.33794219"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.04113847 0.09931705 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04113847 0.09931705 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.05972380 0.08938298 0.00000000" rpy="0.00000000 0.00000000 3.73064128"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.05972380 0.08938298 0.00000000" rpy="0.00000000 0.00000000 3.73064128"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.07601398 0.07601398 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.07601398 0.07601398 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.08938298 0.05972380 0.00000000" rpy="0.00000000 0.00000000 4.12334036"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.08938298 0.05972380 0.00000000" rpy="0.00000000 0.00000000 4.12334036"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.09931705 0.04113847 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.09931705 0.04113847 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.10543442 0.02097221 0.00000000" rpy="0.00000000 0.00000000 4.51603944"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.10543442 0.02097221 0.00000000" rpy="0.00000000 0.00000000 4.51603944"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.10750000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.10750000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.10543442 -0.02097221 0.00000000" rpy="0.00000000 0.00000000 4.90873852"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.10543442 -0.02097221 0.00000000" rpy="0.00000000 0.00000000 4.90873852"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.09931705 -0.04113847 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.09931705 -0.04113847 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.08938298 -0.05972380 0.00000000" rpy="0.00000000 0.00000000 5.30143760"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.08938298 -0.05972380 0.00000000" rpy="0.00000000 0.00000000 5.30143760"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.07601398 -0.07601398 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.07601398 -0.07601398 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.05972380 -0.08938298 0.00000000" rpy="0.00000000 0.00000000 5.69413668"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.05972380 -0.08938298 0.00000000" rpy="0.00000000 0.00000000 5.69413668"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.04113847 -0.09931705 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.04113847 -0.09931705 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.02097221 -0.10543442 0.00000000" rpy="0.00000000 0.00000000 6.08683577"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.02097221 -0.10543442 0.00000000" rpy="0.00000000 0.00000000 6.08683577"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00000000 -0.10750000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00000000 -0.10750000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.02097221 -0.10543442 0.00000000" rpy="0.00000000 0.00000000 6.47953485"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.02097221 -0.10543442 0.00000000" rpy="0.00000000 0.00000000 6.47953485"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.04113847 -0.09931705 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.04113847 -0.09931705 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.05972380 -0.08938298 0.00000000" rpy="0.00000000 0.00000000 6.87223393"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.05972380 -0.08938298 0.00000000" rpy="0.00000000 0.00000000 6.87223393"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.07601398 -0.07601398 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.07601398 -0.07601398 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.08938298 -0.05972380 0.00000000" rpy="0.00000000 0.00000000 7.26493301"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.08938298 -0.05972380 0.00000000" rpy="0.00000000 0.00000000 7.26493301"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.09931705 -0.04113847 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.09931705 -0.04113847 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.10543442 -0.02097221 0.00000000" rpy="0.00000000 0.00000000 7.65763209"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+      <material name="neck_material">
+        <color rgba="0.73000000 0.86000000 0.84000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.10543442 -0.02097221 0.00000000" rpy="0.00000000 0.00000000 7.65763209"/>
+      <geometry>
+        <box size="0.02168000 0.00750000 0.06000000"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="1.00000000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="neck_fixed" type="fixed">
+    <parent link="centrifuge_base"/>
+    <child link="neck"/>
+    <origin xyz="-0.03300000 0.00000000 0.08250000" rpy="0.00000000 0.00000000 0.00000000"/>
+  </joint>
+  <link name="rotor">
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.02812500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.08890600" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.02812500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.08890600" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.02437500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.08671853" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.02437500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.08671853" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.02062500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.08453107" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.02062500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.08453107" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.01687500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.08234360" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.01687500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.08234360" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.01312500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.08015613" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.01312500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.08015613" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.00937500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.07796867" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.00937500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.07796867" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.00562500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.07578120" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.00562500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.07578120" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.00187500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.07359373" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.00187500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.07359373" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00187500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.07140627" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 0.00187500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.07140627" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00562500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.06921880" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 0.00562500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.06921880" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00937500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.06703133" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 0.00937500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.06703133" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.01312500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.06484387" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 0.01312500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.06484387" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.01687500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.06265640" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 0.01687500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.06265640" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.02062500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.06046893" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 0.02062500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.06046893" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.02437500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.05828147" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 0.02437500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.05828147" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.02812500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.05609400" length="0.00375000"/>
+      </geometry>
+      <material name="rotor_material">
+        <color rgba="0.02000000 0.40000000 0.40000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 0.02812500" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.05609400" length="0.00375000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01250000" length="0.02000000"/>
+      </geometry>
+      <material name="hub_material">
+        <color rgba="0.10000000 0.16000000 0.14000000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01250000" length="0.02000000"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="1.00000000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="rotor_joint" type="revolute">
+    <parent link="centrifuge_base"/>
+    <child link="rotor"/>
+    <origin xyz="-0.03300000 0.00000000 0.08250000" rpy="0 0 0"/>
+    <axis xyz="0.00000000 0.00000000 1.00000000"/>
+    <dynamics damping="0.00200000" friction="0.00000000"/>
+    <limit lower="-6.28318531" upper="6.28318531" effort="100.00000000" velocity="100.00000000"/>
+  </joint>
+  <link name="tube_carrier_0">
+    <visual>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.05000000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <link name="tube_carrier_1">
+    <visual>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.05000000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <link name="tube_carrier_2">
+    <visual>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.05000000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <link name="tube_carrier_3">
+    <visual>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.05000000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <link name="tube_carrier_4">
+    <visual>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.05000000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <link name="tube_carrier_5">
+    <visual>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.05000000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <link name="tube_carrier_6">
+    <visual>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.05000000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <link name="tube_carrier_7">
+    <visual>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 1.57079633"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 1.96349541"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 2.35619449"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 2.74889357"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.01000000 0.00000000" rpy="0.00000000 0.00000000 3.14159265"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 0.00923880 0.00000000" rpy="0.00000000 0.00000000 3.53429174"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 0.00707107 0.00000000" rpy="0.00000000 0.00000000 3.92699082"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 0.00382683 0.00000000" rpy="0.00000000 0.00000000 4.31968990"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.01000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 4.71238898"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 5.10508806"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 5.49778714"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 5.89048623"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00000000 -0.01000000 0.00000000" rpy="0.00000000 0.00000000 6.28318531"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00382683 -0.00923880 0.00000000" rpy="0.00000000 0.00000000 6.67588439"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00707107 -0.00707107 0.00000000" rpy="0.00000000 0.00000000 7.06858347"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00923880 -0.00382683 0.00000000" rpy="0.00000000 0.00000000 7.46128255"/>
+      <geometry>
+        <box size="0.00368800 0.00200000 0.09000000"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+      <material name="carrier_material">
+        <color rgba="0.02500000 0.05500000 0.04500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 -0.04425000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.01000000" length="0.00150000"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.05000000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="tube_carrier_0_fixed" type="fixed">
+    <parent link="rotor"/>
+    <child link="tube_carrier_0"/>
+    <origin xyz="0.05800000 0.00000000 0.00110000" rpy="0.00000000 -0.52796210 0.00000000"/>
+  </joint>
+  <joint name="tube_carrier_1_fixed" type="fixed">
+    <parent link="rotor"/>
+    <child link="tube_carrier_1"/>
+    <origin xyz="0.04101219 0.04101219 0.00110000" rpy="0.00000000 -0.52796210 0.78539816"/>
+  </joint>
+  <joint name="tube_carrier_2_fixed" type="fixed">
+    <parent link="rotor"/>
+    <child link="tube_carrier_2"/>
+    <origin xyz="0.00000000 0.05800000 0.00110000" rpy="0.00000000 -0.52796210 1.57079633"/>
+  </joint>
+  <joint name="tube_carrier_3_fixed" type="fixed">
+    <parent link="rotor"/>
+    <child link="tube_carrier_3"/>
+    <origin xyz="-0.04101219 0.04101219 0.00110000" rpy="0.00000000 -0.52796210 2.35619449"/>
+  </joint>
+  <joint name="tube_carrier_4_fixed" type="fixed">
+    <parent link="rotor"/>
+    <child link="tube_carrier_4"/>
+    <origin xyz="-0.05800000 0.00000000 0.00110000" rpy="0.00000000 -0.52796210 3.14159265"/>
+  </joint>
+  <joint name="tube_carrier_5_fixed" type="fixed">
+    <parent link="rotor"/>
+    <child link="tube_carrier_5"/>
+    <origin xyz="-0.04101219 -0.04101219 0.00110000" rpy="0.00000000 -0.52796210 3.92699082"/>
+  </joint>
+  <joint name="tube_carrier_6_fixed" type="fixed">
+    <parent link="rotor"/>
+    <child link="tube_carrier_6"/>
+    <origin xyz="-0.00000000 -0.05800000 0.00110000" rpy="0.00000000 -0.52796210 4.71238898"/>
+  </joint>
+  <joint name="tube_carrier_7_fixed" type="fixed">
+    <parent link="rotor"/>
+    <child link="tube_carrier_7"/>
+    <origin xyz="0.04101219 -0.04101219 0.00110000" rpy="0.00000000 -0.52796210 5.49778714"/>
+  </joint>
+  <link name="cover">
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.10750000" length="0.00500000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.00375000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.07500000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.00625000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.07250000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.00875000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.07000000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.01125000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.06750000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.01375000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.06500000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.01625000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.06250000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.01875000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.06000000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.02125000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.05750000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.02375000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.05500000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.02625000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.05250000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.02875000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.05000000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.03125000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.04750000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.03375000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.04500000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.03625000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.04250000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.03875000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.04000000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00000000 -0.10750000 0.04125000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <cylinder radius="0.03750000" length="0.00250000"/>
+      </geometry>
+      <material name="cover_material">
+        <color rgba="0.16000000 0.25000000 0.23000000 0.38000000"/>
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.25000000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <link name="cover_handle">
+    <visual>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.07500000 0.01500000 0.00500000"/>
+      </geometry>
+      <material name="handle_material">
+        <color rgba="0.02500000 0.04000000 0.03500000 1.00000000"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0.00000000 0.00000000 0.00000000"/>
+      <geometry>
+        <box size="0.07500000 0.01500000 0.00500000"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.00000000 0.00000000 0.00000000" rpy="0 0 0"/>
+      <mass value="0.05000000"/>
+      <inertia ixx="0.000001" ixy="0" ixz="0" iyy="0.000001" iyz="0" izz="0.000001"/>
+    </inertial>
+  </link>
+  <joint name="cover_handle_fixed" type="fixed">
+    <parent link="cover"/>
+    <child link="cover_handle"/>
+    <origin xyz="0.00000000 -0.22250000 0.00250000" rpy="0.00000000 0.00000000 0.00000000"/>
+  </joint>
+  <joint name="lid_hinge" type="revolute">
+    <parent link="centrifuge_base"/>
+    <child link="cover"/>
+    <origin xyz="-0.14050000 0.00000000 0.11250000" rpy="0.00000000 0.00000000 1.57079633"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.5708" upper="0.0" effort="100" velocity="10"/>
+    <dynamics damping="0.15" friction="0.02"/>
+  </joint>
+</robot>

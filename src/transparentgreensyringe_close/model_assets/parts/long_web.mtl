@@ -1,0 +1,49 @@
+# Generated Material Library for compilation_20261217_171320/cuboid_closed_171320_719967
+
+# --- Structural/Physics Properties (Single Definition) ---
+newmtl StructuralMetadata
+X_material STEEL
+X_fragility_rate 0.0000
+X_absolute_fragility 0.0000
+X_density 7800.0000
+X_friction 0.5000
+X_restitution 0.1000
+X_transparency 1.0000
+
+# --- Aesthetic Properties (Four Definitions for Per-Side Color) ---
+newmtl OuterMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.726788 0.726788 0.726788
+d 1
+illum 2
+Kd 0 0.56862745098039214 0.50588235294117645
+map_Kd long_web.png
+
+newmtl InnerMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.726788 0.726788 0.726788
+d 1
+illum 2
+Kd 0 0.56862745098039214 0.50588235294117645
+map_Kd long_web.png
+
+newmtl TopMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.726788 0.726788 0.726788
+d 1
+illum 2
+Kd 0 0.56862745098039214 0.50588235294117645
+map_Kd long_web.png
+
+newmtl BottomMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.726788 0.726788 0.726788
+d 1
+illum 2
+Kd 0 0.56862745098039214 0.50588235294117645
+map_Kd long_web.png
+

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dul="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:pseg="urn:pseg:vocab:"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:soma="http://www.ease-crc.org/ont/SOMA.owl#"
+>
+  <rdf:Description rdf:about="urn:pseg:transaprentredbox1:object/object">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <dul:hasPart rdf:resource="urn:pseg:transaprentredbox1:part/root"/>
+    <dul:hasPart rdf:resource="urn:pseg:transaprentredbox1:part/base"/>
+    <dul:hasPart rdf:resource="urn:pseg:transaprentredbox1:part/rim"/>
+    <dul:hasPart rdf:resource="urn:pseg:transaprentredbox1:part/cover"/>
+    <dul:hasPart rdf:resource="urn:pseg:transaprentredbox1:part/cover_top"/>
+    <pseg:stageFile>scene.usda</pseg:stageFile>
+    <rdfs:label>TransaprentRedBox1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transaprentredbox1:part/base">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_1_conical_closed_170631_556174</pseg:usdPrimPath>
+    <rdfs:label>base</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transaprentredbox1:joint/cover_top">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_4</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:transaprentredbox1:part/cover_top"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:transaprentredbox1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transaprentredbox1:part/cover">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_3_conical_hollow_170631_593220</pseg:usdPrimPath>
+    <rdfs:label>cover</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transaprentredbox1:joint/base">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_1</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:transaprentredbox1:part/base"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:transaprentredbox1:part/root"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:usdPrimPath">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transaprentredbox1:joint/cover">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_3</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:transaprentredbox1:part/cover"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:transaprentredbox1:part/root"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transaprentredbox1:part/root">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_0_conical_hollow_170631_537235</pseg:usdPrimPath>
+    <rdfs:label>root</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transaprentredbox1:part/cover_top">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_4_conical_closed_170631_601486</pseg:usdPrimPath>
+    <rdfs:label>cover_top</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transaprentredbox1:part/rim">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_2_conical_hollow_170631_564636</pseg:usdPrimPath>
+    <rdfs:label>rim</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transaprentredbox1:joint/rim">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_2</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:transaprentredbox1:part/rim"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:transaprentredbox1:part/root"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transaprentredbox1:ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://www.ease-crc.org/ont/SOMA.owl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:primitiveFamily">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:stageFile">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

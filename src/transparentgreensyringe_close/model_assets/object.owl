@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dul="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:pseg="urn:pseg:vocab:"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:soma="http://www.ease-crc.org/ont/SOMA.owl#"
+>
+  <rdf:Description rdf:about="urn:pseg:vocab:usdPrimPath">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:joint/outlet">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_1</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:transparentgreensyringe_close:part/outlet"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:transparentgreensyringe_close:part/root"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:part/cross_web">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>cuboid_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_6_cuboid_closed_171320_722488</pseg:usdPrimPath>
+    <rdfs:label>cross_web</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:part/sliding_disk">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_4_conical_closed_171320_711519</pseg:usdPrimPath>
+    <rdfs:label>sliding_disk</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:object/object">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <dul:hasPart rdf:resource="urn:pseg:transparentgreensyringe_close:part/root"/>
+    <dul:hasPart rdf:resource="urn:pseg:transparentgreensyringe_close:part/outlet"/>
+    <dul:hasPart rdf:resource="urn:pseg:transparentgreensyringe_close:part/side_tabs"/>
+    <dul:hasPart rdf:resource="urn:pseg:transparentgreensyringe_close:part/side_tabs__1"/>
+    <dul:hasPart rdf:resource="urn:pseg:transparentgreensyringe_close:part/sliding_disk"/>
+    <dul:hasPart rdf:resource="urn:pseg:transparentgreensyringe_close:part/long_web"/>
+    <dul:hasPart rdf:resource="urn:pseg:transparentgreensyringe_close:part/cross_web"/>
+    <dul:hasPart rdf:resource="urn:pseg:transparentgreensyringe_close:part/end_plate"/>
+    <pseg:stageFile>scene.usda</pseg:stageFile>
+    <rdfs:label>TransparentGreenSyringe_close</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:part/side_tabs">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>rounded_box_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_2_rounded_box_closed_171320_460720</pseg:usdPrimPath>
+    <rdfs:label>side_tabs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:part/end_plate">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_7_conical_closed_171320_724920</pseg:usdPrimPath>
+    <rdfs:label>end_plate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:joint/long_web">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_5</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:transparentgreensyringe_close:part/long_web"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:transparentgreensyringe_close:part/sliding_disk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:axisZ">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:part/side_tabs__1">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>rounded_box_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_3_rounded_box_closed_171320_578388</pseg:usdPrimPath>
+    <rdfs:label>side_tabs__1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:joint/sliding_disk">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#PrismaticJoint"/>
+    <pseg:axisX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">0.0</pseg:axisX>
+    <pseg:axisY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">0.0</pseg:axisY>
+    <pseg:axisZ rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1.0</pseg:axisZ>
+    <pseg:referenceMetres rdf:datatype="http://www.w3.org/2001/XMLSchema#double">0.0</pseg:referenceMetres>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_4</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:transparentgreensyringe_close:part/sliding_disk"/>
+    <soma:hasJointLimit rdf:resource="urn:pseg:transparentgreensyringe_close:joint/sliding_disk/limit"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:transparentgreensyringe_close:part/root"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:joint/side_tabs">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_2</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:transparentgreensyringe_close:part/side_tabs"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:transparentgreensyringe_close:part/root"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:joint/end_plate">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_7</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:transparentgreensyringe_close:part/end_plate"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:transparentgreensyringe_close:part/sliding_disk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:part/long_web">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>cuboid_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_5_cuboid_closed_171320_719967</pseg:usdPrimPath>
+    <rdfs:label>long_web</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:part/root">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_0_conical_hollow_171320_438253</pseg:usdPrimPath>
+    <rdfs:label>root</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:primitiveFamily">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:joint/side_tabs__1">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_3</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:transparentgreensyringe_close:part/side_tabs__1"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:transparentgreensyringe_close:part/root"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://www.ease-crc.org/ont/SOMA.owl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:joint/sliding_disk/limit">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#JointLimit"/>
+    <soma:hasJointPositionMax rdf:datatype="http://www.w3.org/2001/XMLSchema#double">0.113</soma:hasJointPositionMax>
+    <soma:hasJointPositionMin rdf:datatype="http://www.w3.org/2001/XMLSchema#double">0.0</soma:hasJointPositionMin>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:joint/cross_web">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_6</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:transparentgreensyringe_close:part/cross_web"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:transparentgreensyringe_close:part/sliding_disk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:transparentgreensyringe_close:part/outlet">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_1_conical_hollow_171320_451562</pseg:usdPrimPath>
+    <rdfs:label>outlet</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:axisY">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:referenceMetres">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:stageFile">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:axisX">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

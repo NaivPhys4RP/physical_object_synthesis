@@ -1,0 +1,730 @@
+{
+  "@context": {
+    "dul": "http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "pseg": "urn:pseg:vocab:",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "soma": "http://www.ease-crc.org/ont/SOMA.owl#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "pseg:referenceRadians",
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/radial_tubes__1",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_hollow_shape",
+      "pseg:usdPrimPath": "/Root/Link_6_conical_hollow_171008_105140",
+      "rdfs:label": "radial_tubes__1"
+    },
+    {
+      "@id": "pseg:axisZ",
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/bottom_trim",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_1",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/bottom_trim"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/root"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/hinge_tabs",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "cuboid_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_30_cuboid_closed_171008_346279",
+      "rdfs:label": "hinge_tabs"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/lower_keys",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_19",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lower_keys"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/panel"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/inner_disc",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_4_conical_closed_171008_091505",
+      "rdfs:label": "inner_disc"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/lower_keys__3",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_22",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lower_keys__3"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/panel"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/center_cap",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_13",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/center_cap"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/inner_disc"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/lid_front_tab",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "cuboid_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_29_cuboid_closed_171008_343876",
+      "rdfs:label": "lid_front_tab"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/radial_tubes",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_hollow_shape",
+      "pseg:usdPrimPath": "/Root/Link_5_conical_hollow_171008_099727",
+      "rdfs:label": "radial_tubes"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:ontology",
+      "@type": "owl:Ontology",
+      "owl:imports": {
+        "@id": "http://www.ease-crc.org/ont/SOMA.owl"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/lid_raised_top",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_28_conical_closed_171008_335219",
+      "rdfs:label": "lid_raised_top"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/radial_tubes__6",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_11",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/radial_tubes__6"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/inner_disc"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/panel",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_16",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/panel"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/front_slope"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/red_key",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_23",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/red_key"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/panel"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/root",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "rounded_box_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_0_rounded_box_closed_171007_833100",
+      "rdfs:label": "root"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/blue_key",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_24",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/blue_key"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/panel"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/radial_tubes__6",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_hollow_shape",
+      "pseg:usdPrimPath": "/Root/Link_11_conical_hollow_171008_132600",
+      "rdfs:label": "radial_tubes__6"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/front_slope",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "wedge_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_15_wedge_closed_171008_157193",
+      "rdfs:label": "front_slope"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/lid_raised_wall",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_27",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lid_raised_wall"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lid"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/outer_wall",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_2",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/outer_wall"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/root"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/lid/limit",
+      "@type": "soma:JointLimit",
+      "soma:hasJointPositionMax": 1.75,
+      "soma:hasJointPositionMin": 0.0
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/lower_keys__1",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "cuboid_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_20_cuboid_closed_171008_272455",
+      "rdfs:label": "lower_keys__1"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/radial_tubes__2",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_hollow_shape",
+      "pseg:usdPrimPath": "/Root/Link_7_conical_hollow_171008_111283",
+      "rdfs:label": "radial_tubes__2"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/lid_rim",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_26",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lid_rim"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lid"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/lid_rim",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_hollow_shape",
+      "pseg:usdPrimPath": "/Root/Link_26_conical_hollow_171008_318654",
+      "rdfs:label": "lid_rim"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/hinge_tabs",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_30",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/hinge_tabs"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lid"
+      }
+    },
+    {
+      "@id": "pseg:stageFile",
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/display_windows",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_17",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/display_windows"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/panel"
+      }
+    },
+    {
+      "@id": "pseg:usdPrimPath",
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "@id": "pseg:axisX",
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/radial_tubes__3",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_hollow_shape",
+      "pseg:usdPrimPath": "/Root/Link_8_conical_hollow_171008_116463",
+      "rdfs:label": "radial_tubes__3"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/hinge_tabs__1",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "cuboid_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_31_cuboid_closed_171008_348652",
+      "rdfs:label": "hinge_tabs__1"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/radial_tubes__4",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_hollow_shape",
+      "pseg:usdPrimPath": "/Root/Link_9_conical_hollow_171008_121651",
+      "rdfs:label": "radial_tubes__4"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/radial_tubes__2",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_7",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/radial_tubes__2"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/inner_disc"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/radial_tubes__7",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_hollow_shape",
+      "pseg:usdPrimPath": "/Root/Link_12_conical_hollow_171008_138363",
+      "rdfs:label": "radial_tubes__7"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/radial_tubes__7",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_12",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/radial_tubes__7"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/inner_disc"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/center_cap",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_13_conical_closed_171008_143585",
+      "rdfs:label": "center_cap"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/lower_keys__1",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_20",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lower_keys__1"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/panel"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/radial_tubes",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_5",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/radial_tubes"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/inner_disc"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/display_windows__1",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_18",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/display_windows__1"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/panel"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/outer_wall",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_hollow_shape",
+      "pseg:usdPrimPath": "/Root/Link_2_conical_hollow_171008_053885",
+      "rdfs:label": "outer_wall"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/lid",
+      "@type": "soma:RevoluteJoint",
+      "pseg:axisX": -1.0,
+      "pseg:axisY": 0.0,
+      "pseg:axisZ": 0.0,
+      "pseg:referenceRadians": 0.0,
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_25",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lid"
+      },
+      "soma:hasJointLimit": {
+        "@id": "urn:pseg:centrifuge_close:joint/lid/limit"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/outer_wall"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/panel",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "rounded_box_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_16_rounded_box_closed_171008_159551",
+      "rdfs:label": "panel"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/radial_tubes__3",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_8",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/radial_tubes__3"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/inner_disc"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/blue_key",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "cuboid_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_24_cuboid_closed_171008_281757",
+      "rdfs:label": "blue_key"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/lid_front_tab",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_29",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lid_front_tab"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lid"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/radial_tubes__5",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_10",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/radial_tubes__5"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/inner_disc"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/display_windows",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "cuboid_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_17_cuboid_closed_171008_265465",
+      "rdfs:label": "display_windows"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/radial_tubes__4",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_9",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/radial_tubes__4"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/inner_disc"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/bottom_trim",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "rounded_box_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_1_rounded_box_closed_171007_946244",
+      "rdfs:label": "bottom_trim"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/lower_keys__2",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_21",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lower_keys__2"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/panel"
+      }
+    },
+    {
+      "@id": "pseg:primitiveFamily",
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "@id": "pseg:axisY",
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/radial_tubes__1",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_6",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/radial_tubes__1"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/inner_disc"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/lid_raised_top",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_28",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lid_raised_top"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lid_raised_wall"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/front_slope",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_15",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/front_slope"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/root"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/center_pin",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_14_conical_closed_171008_151722",
+      "rdfs:label": "center_pin"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/hinge_tabs__1",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_31",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/hinge_tabs__1"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/lid"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:object/object",
+      "@type": "dul:PhysicalObject",
+      "dul:hasPart": [
+        {
+          "@id": "urn:pseg:centrifuge_close:part/root"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/bottom_trim"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/outer_wall"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/inner_floor"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/inner_disc"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/radial_tubes"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/radial_tubes__1"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/radial_tubes__2"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/radial_tubes__3"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/radial_tubes__4"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/radial_tubes__5"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/radial_tubes__6"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/radial_tubes__7"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/center_cap"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/center_pin"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/front_slope"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/panel"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/display_windows"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/display_windows__1"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/lower_keys"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/lower_keys__1"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/lower_keys__2"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/lower_keys__3"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/red_key"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/blue_key"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/lid"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/lid_rim"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/lid_raised_wall"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/lid_raised_top"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/lid_front_tab"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/hinge_tabs"
+        },
+        {
+          "@id": "urn:pseg:centrifuge_close:part/hinge_tabs__1"
+        }
+      ],
+      "pseg:stageFile": "scene.usda",
+      "rdfs:label": "centrifuge_close"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/radial_tubes__5",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_hollow_shape",
+      "pseg:usdPrimPath": "/Root/Link_10_conical_hollow_171008_127215",
+      "rdfs:label": "radial_tubes__5"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/lower_keys",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "cuboid_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_19_cuboid_closed_171008_270180",
+      "rdfs:label": "lower_keys"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/lower_keys__3",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "cuboid_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_22_cuboid_closed_171008_277096",
+      "rdfs:label": "lower_keys__3"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/center_pin",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_14",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/center_pin"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/center_cap"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/lid_raised_wall",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_hollow_shape",
+      "pseg:usdPrimPath": "/Root/Link_27_conical_hollow_171008_326857",
+      "rdfs:label": "lid_raised_wall"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/red_key",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "cuboid_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_23_cuboid_closed_171008_279415",
+      "rdfs:label": "red_key"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/lid",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_25_conical_closed_171008_284175",
+      "rdfs:label": "lid"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/inner_floor",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_3_conical_closed_171008_061929",
+      "rdfs:label": "inner_floor"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/inner_floor",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_3",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/inner_floor"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/outer_wall"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/display_windows__1",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "cuboid_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_18_cuboid_closed_171008_267843",
+      "rdfs:label": "display_windows__1"
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:joint/inner_disc",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_4",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:centrifuge_close:part/inner_disc"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:centrifuge_close:part/inner_floor"
+      }
+    },
+    {
+      "@id": "urn:pseg:centrifuge_close:part/lower_keys__2",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "cuboid_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_21_cuboid_closed_171008_274775",
+      "rdfs:label": "lower_keys__2"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "version": "articulated_v1",
+  "parts": [
+    {
+      "id": "root",
+      "primitive": "conical_hollow_shape",
+      "dimensions": {
+        "outer_bottom_radius": 0.031,
+        "outer_top_radius": 0.05,
+        "inner_bottom_radius": 0.027,
+        "inner_top_radius": 0.047,
+        "height": 0.12,
+        "segments": 64,
+        "rings": 16
+      },
+      "color": {
+        "space": "sRGB",
+        "rgb": [
+          218,
+          219,
+          214
+        ]
+      },
+      "opacity": 1,
+      "parent": "",
+      "parent_anchor": {
+        "pos_x": 0,
+        "pos_y": 0,
+        "pos_z": 0,
+        "roll": 0,
+        "pitch": 0,
+        "yaw": 0
+      },
+      "child_anchor": {
+        "pos_x": 0,
+        "pos_y": 0,
+        "pos_z": 0,
+        "roll": 0,
+        "pitch": 0,
+        "yaw": 0
+      },
+      "repeat": {
+        "count": 1,
+        "step": {
+          "pos_x": 0,
+          "pos_y": 0,
+          "pos_z": 0,
+          "roll": 0,
+          "pitch": 0,
+          "yaw": 0
+        }
+      },
+      "joint": {
+        "type": "fixed",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "lower": 0,
+        "upper": 0,
+        "reference": 0
+      }
+    },
+    {
+      "id": "base",
+      "primitive": "conical_closed_shape",
+      "dimensions": {
+        "outer_bottom_radius": 0.031,
+        "outer_top_radius": 0.0318,
+        "height": 0.006,
+        "segments": 64,
+        "rings": 8
+      },
+      "color": {
+        "space": "sRGB",
+        "rgb": [
+          218,
+          219,
+          214
+        ]
+      },
+      "opacity": 1,
+      "parent": "root",
+      "parent_anchor": {
+        "pos_x": 0,
+        "pos_y": 0,
+        "pos_z": 0,
+        "roll": 0,
+        "pitch": 0,
+        "yaw": 0
+      },
+      "child_anchor": {
+        "pos_x": 0,
+        "pos_y": 0,
+        "pos_z": 0,
+        "roll": 0,
+        "pitch": 0,
+        "yaw": 0
+      },
+      "repeat": {
+        "count": 1,
+        "step": {
+          "pos_x": 0,
+          "pos_y": 0,
+          "pos_z": 0,
+          "roll": 0,
+          "pitch": 0,
+          "yaw": 0
+        }
+      },
+      "joint": {
+        "type": "fixed",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "lower": 0,
+        "upper": 0,
+        "reference": 0
+      }
+    },
+    {
+      "id": "side_arc",
+      "primitive": "torus_closed_shape",
+      "dimensions": {
+        "major_radius": 0.038,
+        "minor_radius": 0.01,
+        "arc_degrees": 180,
+        "major_segments": 64,
+        "minor_segments": 32
+      },
+      "color": {
+        "space": "sRGB",
+        "rgb": [
+          218,
+          219,
+          214
+        ]
+      },
+      "opacity": 1,
+      "parent": "root",
+      "parent_anchor": {
+        "pos_x": 0.039,
+        "pos_y": 0,
+        "pos_z": 0.03,
+        "roll": -1.5707963268,
+        "pitch": 1.5707963268,
+        "yaw": 0
+      },
+      "child_anchor": {
+        "pos_x": 0.038,
+        "pos_y": 0,
+        "pos_z": 0,
+        "roll": 0,
+        "pitch": 0,
+        "yaw": 0
+      },
+      "repeat": {
+        "count": 1,
+        "step": {
+          "pos_x": 0,
+          "pos_y": 0,
+          "pos_z": 0,
+          "roll": 0,
+          "pitch": 0,
+          "yaw": 0
+        }
+      },
+      "joint": {
+        "type": "fixed",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "lower": 0,
+        "upper": 0,
+        "reference": 0
+      }
+    }
+  ]
+}

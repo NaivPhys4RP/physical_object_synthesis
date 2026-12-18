@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dul="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:pseg="urn:pseg:vocab:"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:soma="http://www.ease-crc.org/ont/SOMA.owl#"
+>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/outer_wall">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_2_conical_hollow_171008_053885</pseg:usdPrimPath>
+    <rdfs:label>outer_wall</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:stageFile">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:object/object">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/root"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/bottom_trim"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/outer_wall"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/inner_floor"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/inner_disc"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes__1"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes__2"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes__3"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes__4"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes__5"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes__6"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes__7"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/center_cap"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/center_pin"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/front_slope"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/panel"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/display_windows"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/display_windows__1"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/lower_keys"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/lower_keys__1"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/lower_keys__2"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/lower_keys__3"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/red_key"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/blue_key"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/lid"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/lid_rim"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/lid_raised_wall"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/lid_raised_top"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/lid_front_tab"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/hinge_tabs"/>
+    <dul:hasPart rdf:resource="urn:pseg:centrifuge_close:part/hinge_tabs__1"/>
+    <pseg:stageFile>scene.usda</pseg:stageFile>
+    <rdfs:label>centrifuge_close</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/center_pin">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_14_conical_closed_171008_151722</pseg:usdPrimPath>
+    <rdfs:label>center_pin</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/radial_tubes__1">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_6_conical_hollow_171008_105140</pseg:usdPrimPath>
+    <rdfs:label>radial_tubes__1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/center_cap">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_13_conical_closed_171008_143585</pseg:usdPrimPath>
+    <rdfs:label>center_cap</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/lid/limit">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#JointLimit"/>
+    <soma:hasJointPositionMax rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1.75</soma:hasJointPositionMax>
+    <soma:hasJointPositionMin rdf:datatype="http://www.w3.org/2001/XMLSchema#double">0.0</soma:hasJointPositionMin>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/lid_raised_wall">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_27</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/lid_raised_wall"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/lid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/radial_tubes__5">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_10_conical_hollow_171008_127215</pseg:usdPrimPath>
+    <rdfs:label>radial_tubes__5</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/hinge_tabs">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_30</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/hinge_tabs"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/lid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/center_cap">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_13</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/center_cap"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/inner_disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/lower_keys__2">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>cuboid_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_21_cuboid_closed_171008_274775</pseg:usdPrimPath>
+    <rdfs:label>lower_keys__2</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/inner_disc">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_4</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/inner_disc"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/inner_floor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/radial_tubes__4">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_9</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes__4"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/inner_disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/lid_rim">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_26_conical_hollow_171008_318654</pseg:usdPrimPath>
+    <rdfs:label>lid_rim</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/radial_tubes__6">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_11</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes__6"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/inner_disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/lid">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#RevoluteJoint"/>
+    <pseg:axisX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-1.0</pseg:axisX>
+    <pseg:axisY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">0.0</pseg:axisY>
+    <pseg:axisZ rdf:datatype="http://www.w3.org/2001/XMLSchema#double">0.0</pseg:axisZ>
+    <pseg:referenceRadians rdf:datatype="http://www.w3.org/2001/XMLSchema#double">0.0</pseg:referenceRadians>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_25</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/lid"/>
+    <soma:hasJointLimit rdf:resource="urn:pseg:centrifuge_close:joint/lid/limit"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/outer_wall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/radial_tubes__3">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_8_conical_hollow_171008_116463</pseg:usdPrimPath>
+    <rdfs:label>radial_tubes__3</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/hinge_tabs__1">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>cuboid_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_31_cuboid_closed_171008_348652</pseg:usdPrimPath>
+    <rdfs:label>hinge_tabs__1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/root">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>rounded_box_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_0_rounded_box_closed_171007_833100</pseg:usdPrimPath>
+    <rdfs:label>root</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/radial_tubes">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_5_conical_hollow_171008_099727</pseg:usdPrimPath>
+    <rdfs:label>radial_tubes</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:referenceRadians">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/radial_tubes__4">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_9_conical_hollow_171008_121651</pseg:usdPrimPath>
+    <rdfs:label>radial_tubes__4</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/lid_raised_top">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_28_conical_closed_171008_335219</pseg:usdPrimPath>
+    <rdfs:label>lid_raised_top</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/radial_tubes__3">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_8</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes__3"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/inner_disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/lower_keys__1">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_20</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/lower_keys__1"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/panel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/inner_disc">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_4_conical_closed_171008_091505</pseg:usdPrimPath>
+    <rdfs:label>inner_disc</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/radial_tubes__7">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_12</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes__7"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/inner_disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/blue_key">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_24</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/blue_key"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/panel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/panel">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>rounded_box_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_16_rounded_box_closed_171008_159551</pseg:usdPrimPath>
+    <rdfs:label>panel</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/red_key">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>cuboid_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_23_cuboid_closed_171008_279415</pseg:usdPrimPath>
+    <rdfs:label>red_key</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/red_key">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_23</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/red_key"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/panel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/panel">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_16</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/panel"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/front_slope"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/outer_wall">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_2</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/outer_wall"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/root"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/lower_keys">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>cuboid_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_19_cuboid_closed_171008_270180</pseg:usdPrimPath>
+    <rdfs:label>lower_keys</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/radial_tubes__6">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_11_conical_hollow_171008_132600</pseg:usdPrimPath>
+    <rdfs:label>radial_tubes__6</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/lid">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_25_conical_closed_171008_284175</pseg:usdPrimPath>
+    <rdfs:label>lid</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/lid_front_tab">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>cuboid_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_29_cuboid_closed_171008_343876</pseg:usdPrimPath>
+    <rdfs:label>lid_front_tab</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://www.ease-crc.org/ont/SOMA.owl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/bottom_trim">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>rounded_box_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_1_rounded_box_closed_171007_946244</pseg:usdPrimPath>
+    <rdfs:label>bottom_trim</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/lower_keys__2">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_21</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/lower_keys__2"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/panel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/lower_keys__3">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_22</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/lower_keys__3"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/panel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/radial_tubes">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_5</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/inner_disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/display_windows">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_17</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/display_windows"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/panel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/radial_tubes__1">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_6</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes__1"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/inner_disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/bottom_trim">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_1</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/bottom_trim"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/root"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/radial_tubes__2">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_7_conical_hollow_171008_111283</pseg:usdPrimPath>
+    <rdfs:label>radial_tubes__2</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/lower_keys__1">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>cuboid_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_20_cuboid_closed_171008_272455</pseg:usdPrimPath>
+    <rdfs:label>lower_keys__1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/lower_keys__3">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>cuboid_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_22_cuboid_closed_171008_277096</pseg:usdPrimPath>
+    <rdfs:label>lower_keys__3</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/front_slope">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>wedge_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_15_wedge_closed_171008_157193</pseg:usdPrimPath>
+    <rdfs:label>front_slope</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/inner_floor">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_3</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/inner_floor"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/outer_wall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/lid_raised_wall">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_27_conical_hollow_171008_326857</pseg:usdPrimPath>
+    <rdfs:label>lid_raised_wall</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/lid_rim">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_26</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/lid_rim"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/lid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/display_windows__1">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_18</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/display_windows__1"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/panel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:usdPrimPath">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/center_pin">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_14</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/center_pin"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/center_cap"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:axisX">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/hinge_tabs">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>cuboid_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_30_cuboid_closed_171008_346279</pseg:usdPrimPath>
+    <rdfs:label>hinge_tabs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/display_windows__1">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>cuboid_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_18_cuboid_closed_171008_267843</pseg:usdPrimPath>
+    <rdfs:label>display_windows__1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/hinge_tabs__1">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_31</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/hinge_tabs__1"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/lid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/lid_front_tab">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_29</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/lid_front_tab"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/lid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/lid_raised_top">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_28</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/lid_raised_top"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/lid_raised_wall"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/radial_tubes__5">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_10</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes__5"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/inner_disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/radial_tubes__2">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_7</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/radial_tubes__2"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/inner_disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/inner_floor">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_3_conical_closed_171008_061929</pseg:usdPrimPath>
+    <rdfs:label>inner_floor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/display_windows">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>cuboid_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_17_cuboid_closed_171008_265465</pseg:usdPrimPath>
+    <rdfs:label>display_windows</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/blue_key">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>cuboid_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_24_cuboid_closed_171008_281757</pseg:usdPrimPath>
+    <rdfs:label>blue_key</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:part/radial_tubes__7">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_12_conical_hollow_171008_138363</pseg:usdPrimPath>
+    <rdfs:label>radial_tubes__7</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/front_slope">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_15</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/front_slope"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/root"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:axisY">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:primitiveFamily">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:centrifuge_close:joint/lower_keys">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_19</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:centrifuge_close:part/lower_keys"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:centrifuge_close:part/panel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:axisZ">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

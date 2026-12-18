@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dul="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:pseg="urn:pseg:vocab:"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:soma="http://www.ease-crc.org/ont/SOMA.owl#"
+>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__20">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_28</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__20"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__10">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_18_conical_closed_164715_680601</pseg:usdPrimPath>
+    <rdfs:label>ribs__10</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/insert">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_7_conical_closed_164715_586985</pseg:usdPrimPath>
+    <rdfs:label>insert</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://www.ease-crc.org/ont/SOMA.owl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/cover">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_5</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/cover"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/neck"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__9">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_17</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__9"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__15">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_23_conical_closed_164715_706553</pseg:usdPrimPath>
+    <rdfs:label>ribs__15</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__24">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_32_conical_closed_164715_793774</pseg:usdPrimPath>
+    <rdfs:label>ribs__24</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__5">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_13_conical_closed_164715_653966</pseg:usdPrimPath>
+    <rdfs:label>ribs__5</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/shoulder">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_2</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/shoulder"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/root"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__2">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_10</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__2"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:stageFile">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__29">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_37_conical_closed_164715_820144</pseg:usdPrimPath>
+    <rdfs:label>ribs__29</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/neck">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_3_conical_hollow_164715_542813</pseg:usdPrimPath>
+    <rdfs:label>neck</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__17">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_25</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__17"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__2">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_10_conical_closed_164715_637955</pseg:usdPrimPath>
+    <rdfs:label>ribs__2</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__19">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_27_conical_closed_164715_727615</pseg:usdPrimPath>
+    <rdfs:label>ribs__19</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__9">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_17_conical_closed_164715_675371</pseg:usdPrimPath>
+    <rdfs:label>ribs__9</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__3">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_11_conical_closed_164715_643466</pseg:usdPrimPath>
+    <rdfs:label>ribs__3</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__25">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_33</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__25"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__26">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_34_conical_closed_164715_804202</pseg:usdPrimPath>
+    <rdfs:label>ribs__26</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__30">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_38</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__30"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__14">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_22_conical_closed_164715_701404</pseg:usdPrimPath>
+    <rdfs:label>ribs__14</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_8</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__22">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_30</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__22"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__31">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_39</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__31"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__7">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_15</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__7"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/root">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_0_conical_hollow_164715_474714</pseg:usdPrimPath>
+    <rdfs:label>root</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__24">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_32</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__24"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__26">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_34</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__26"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:primitiveFamily">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__23">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_31</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__23"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__6">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_14_conical_closed_164715_659200</pseg:usdPrimPath>
+    <rdfs:label>ribs__6</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__8">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_16_conical_closed_164715_669587</pseg:usdPrimPath>
+    <rdfs:label>ribs__8</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__11">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_19_conical_closed_164715_685893</pseg:usdPrimPath>
+    <rdfs:label>ribs__11</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__18">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_26_conical_closed_164715_722390</pseg:usdPrimPath>
+    <rdfs:label>ribs__18</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__16">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_24_conical_closed_164715_711814</pseg:usdPrimPath>
+    <rdfs:label>ribs__16</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/cover">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_5_conical_hollow_164715_565174</pseg:usdPrimPath>
+    <rdfs:label>cover</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__27">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_35</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__27"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__10">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_18</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__10"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:object/object">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/root"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/base"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/shoulder"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/neck"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/neck_band"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/cover"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/cover_top"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/insert"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__1"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__2"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__3"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__4"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__5"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__6"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__7"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__8"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__9"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__10"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__11"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__12"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__13"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__14"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__15"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__16"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__17"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__18"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__19"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__20"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__21"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__22"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__23"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__24"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__25"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__26"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__27"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__28"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__29"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__30"/>
+    <dul:hasPart rdf:resource="urn:pseg:tube1:part/ribs__31"/>
+    <pseg:stageFile>scene.usda</pseg:stageFile>
+    <rdfs:label>tube1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_8_conical_closed_164715_595523</pseg:usdPrimPath>
+    <rdfs:label>ribs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__15">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_23</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__15"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/shoulder">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_2_conical_hollow_164715_500993</pseg:usdPrimPath>
+    <rdfs:label>shoulder</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__4">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_12</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__4"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__31">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_39_conical_closed_164715_830888</pseg:usdPrimPath>
+    <rdfs:label>ribs__31</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__28">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_36</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__28"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__12">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_20_conical_closed_164715_691044</pseg:usdPrimPath>
+    <rdfs:label>ribs__12</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__18">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_26</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__18"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/insert">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_7</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/insert"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__21">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_29_conical_closed_164715_777841</pseg:usdPrimPath>
+    <rdfs:label>ribs__21</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__29">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_37</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__29"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__20">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_28_conical_closed_164715_732754</pseg:usdPrimPath>
+    <rdfs:label>ribs__20</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__11">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_19</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__11"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__27">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_35_conical_closed_164715_809535</pseg:usdPrimPath>
+    <rdfs:label>ribs__27</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__13">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_21_conical_closed_164715_696227</pseg:usdPrimPath>
+    <rdfs:label>ribs__13</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__4">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_12_conical_closed_164715_648620</pseg:usdPrimPath>
+    <rdfs:label>ribs__4</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/cover_top">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_6_conical_hollow_164715_578713</pseg:usdPrimPath>
+    <rdfs:label>cover_top</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__17">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_25_conical_closed_164715_717069</pseg:usdPrimPath>
+    <rdfs:label>ribs__17</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/cover_top">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_6</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/cover_top"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__28">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_36_conical_closed_164715_814970</pseg:usdPrimPath>
+    <rdfs:label>ribs__28</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/base">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_1</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/base"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/root"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__23">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_31_conical_closed_164715_788321</pseg:usdPrimPath>
+    <rdfs:label>ribs__23</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__16">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_24</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__16"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__8">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_16</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__8"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__7">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_15_conical_closed_164715_664311</pseg:usdPrimPath>
+    <rdfs:label>ribs__7</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/neck">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_3</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/neck"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/shoulder"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__14">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_22</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__14"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/base">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_1_conical_closed_164715_492061</pseg:usdPrimPath>
+    <rdfs:label>base</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__13">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_21</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__13"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__1">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_9_conical_closed_164715_600727</pseg:usdPrimPath>
+    <rdfs:label>ribs__1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/neck_band">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_4_conical_hollow_164715_556827</pseg:usdPrimPath>
+    <rdfs:label>neck_band</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__12">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_20</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__12"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__22">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_30_conical_closed_164715_783055</pseg:usdPrimPath>
+    <rdfs:label>ribs__22</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/neck_band">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_4</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/neck_band"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/neck"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__5">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_13</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__5"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__1">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_9</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__1"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__21">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_29</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__21"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__3">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_11</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__3"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__25">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_33_conical_closed_164715_799058</pseg:usdPrimPath>
+    <rdfs:label>ribs__25</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__19">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_27</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__19"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:part/ribs__30">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_38_conical_closed_164715_825644</pseg:usdPrimPath>
+    <rdfs:label>ribs__30</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:tube1:joint/ribs__6">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_14</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:tube1:part/ribs__6"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:tube1:part/cover"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:usdPrimPath">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

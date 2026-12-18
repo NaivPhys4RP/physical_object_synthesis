@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dul="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:pseg="urn:pseg:vocab:"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:soma="http://www.ease-crc.org/ont/SOMA.owl#"
+>
+  <rdf:Description rdf:about="urn:pseg:whitecup1:part/base">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_1_conical_closed_165151_788528</pseg:usdPrimPath>
+    <rdfs:label>base</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:whitecup1:joint/side_arc">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_2</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:whitecup1:part/side_arc"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:whitecup1:part/root"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:whitecup1:ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://www.ease-crc.org/ont/SOMA.owl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:primitiveFamily">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:whitecup1:object/object">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <dul:hasPart rdf:resource="urn:pseg:whitecup1:part/root"/>
+    <dul:hasPart rdf:resource="urn:pseg:whitecup1:part/base"/>
+    <dul:hasPart rdf:resource="urn:pseg:whitecup1:part/side_arc"/>
+    <pseg:stageFile>scene.usda</pseg:stageFile>
+    <rdfs:label>whiteCup1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:whitecup1:part/side_arc">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>torus_closed_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_2_torus_closed_165151_797367</pseg:usdPrimPath>
+    <rdfs:label>side_arc</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:whitecup1:joint/base">
+    <rdf:type rdf:resource="http://www.ease-crc.org/ont/SOMA.owl#FixedJoint"/>
+    <pseg:usdPrimPath>/Root/ArticulatedJoint_1</pseg:usdPrimPath>
+    <soma:hasChildLink rdf:resource="urn:pseg:whitecup1:part/base"/>
+    <soma:hasParentLink rdf:resource="urn:pseg:whitecup1:part/root"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:whitecup1:part/root">
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    <pseg:primitiveFamily>conical_hollow_shape</pseg:primitiveFamily>
+    <pseg:usdPrimPath>/Root/Link_0_conical_hollow_165151_768584</pseg:usdPrimPath>
+    <rdfs:label>root</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:stageFile">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:pseg:vocab:usdPrimPath">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

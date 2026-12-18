@@ -1,0 +1,226 @@
+{
+  "@context": {
+    "dul": "http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "pseg": "urn:pseg:vocab:",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "soma": "http://www.ease-crc.org/ont/SOMA.owl#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "pseg:stageFile",
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:joint/sliding_disk/limit",
+      "@type": "soma:JointLimit",
+      "soma:hasJointPositionMax": 0.113,
+      "soma:hasJointPositionMin": 0.0
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:part/cross_web",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "cuboid_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_6_cuboid_closed_171320_722488",
+      "rdfs:label": "cross_web"
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:part/side_tabs__1",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "rounded_box_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_3_rounded_box_closed_171320_578388",
+      "rdfs:label": "side_tabs__1"
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:joint/cross_web",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_6",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:transparentgreensyringe_close:part/cross_web"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:transparentgreensyringe_close:part/sliding_disk"
+      }
+    },
+    {
+      "@id": "pseg:referenceMetres",
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:part/root",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_hollow_shape",
+      "pseg:usdPrimPath": "/Root/Link_0_conical_hollow_171320_438253",
+      "rdfs:label": "root"
+    },
+    {
+      "@id": "pseg:primitiveFamily",
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:object/object",
+      "@type": "dul:PhysicalObject",
+      "dul:hasPart": [
+        {
+          "@id": "urn:pseg:transparentgreensyringe_close:part/root"
+        },
+        {
+          "@id": "urn:pseg:transparentgreensyringe_close:part/outlet"
+        },
+        {
+          "@id": "urn:pseg:transparentgreensyringe_close:part/side_tabs"
+        },
+        {
+          "@id": "urn:pseg:transparentgreensyringe_close:part/side_tabs__1"
+        },
+        {
+          "@id": "urn:pseg:transparentgreensyringe_close:part/sliding_disk"
+        },
+        {
+          "@id": "urn:pseg:transparentgreensyringe_close:part/long_web"
+        },
+        {
+          "@id": "urn:pseg:transparentgreensyringe_close:part/cross_web"
+        },
+        {
+          "@id": "urn:pseg:transparentgreensyringe_close:part/end_plate"
+        }
+      ],
+      "pseg:stageFile": "scene.usda",
+      "rdfs:label": "TransparentGreenSyringe_close"
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:part/outlet",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_hollow_shape",
+      "pseg:usdPrimPath": "/Root/Link_1_conical_hollow_171320_451562",
+      "rdfs:label": "outlet"
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:part/end_plate",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_7_conical_closed_171320_724920",
+      "rdfs:label": "end_plate"
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:joint/side_tabs__1",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_3",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:transparentgreensyringe_close:part/side_tabs__1"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:transparentgreensyringe_close:part/root"
+      }
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:joint/outlet",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_1",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:transparentgreensyringe_close:part/outlet"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:transparentgreensyringe_close:part/root"
+      }
+    },
+    {
+      "@id": "pseg:axisX",
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "@id": "pseg:usdPrimPath",
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:part/sliding_disk",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "conical_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_4_conical_closed_171320_711519",
+      "rdfs:label": "sliding_disk"
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:joint/side_tabs",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_2",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:transparentgreensyringe_close:part/side_tabs"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:transparentgreensyringe_close:part/root"
+      }
+    },
+    {
+      "@id": "pseg:axisY",
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "@id": "pseg:axisZ",
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:joint/sliding_disk",
+      "@type": "soma:PrismaticJoint",
+      "pseg:axisX": 0.0,
+      "pseg:axisY": 0.0,
+      "pseg:axisZ": 1.0,
+      "pseg:referenceMetres": 0.0,
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_4",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:transparentgreensyringe_close:part/sliding_disk"
+      },
+      "soma:hasJointLimit": {
+        "@id": "urn:pseg:transparentgreensyringe_close:joint/sliding_disk/limit"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:transparentgreensyringe_close:part/root"
+      }
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:joint/end_plate",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_7",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:transparentgreensyringe_close:part/end_plate"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:transparentgreensyringe_close:part/sliding_disk"
+      }
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:joint/long_web",
+      "@type": "soma:FixedJoint",
+      "pseg:usdPrimPath": "/Root/ArticulatedJoint_5",
+      "soma:hasChildLink": {
+        "@id": "urn:pseg:transparentgreensyringe_close:part/long_web"
+      },
+      "soma:hasParentLink": {
+        "@id": "urn:pseg:transparentgreensyringe_close:part/sliding_disk"
+      }
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:part/long_web",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "cuboid_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_5_cuboid_closed_171320_719967",
+      "rdfs:label": "long_web"
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:ontology",
+      "@type": "owl:Ontology",
+      "owl:imports": {
+        "@id": "http://www.ease-crc.org/ont/SOMA.owl"
+      }
+    },
+    {
+      "@id": "urn:pseg:transparentgreensyringe_close:part/side_tabs",
+      "@type": "dul:PhysicalObject",
+      "pseg:primitiveFamily": "rounded_box_closed_shape",
+      "pseg:usdPrimPath": "/Root/Link_2_rounded_box_closed_171320_460720",
+      "rdfs:label": "side_tabs"
+    }
+  ]
+}

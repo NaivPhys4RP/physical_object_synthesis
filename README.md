@@ -34,13 +34,12 @@ physical_object_synthesis/
 ## Generation Demo
 *(Demo videos illustrating end-to-end model synthesis from RGB-D observations to CRAM-ready Python/USD packages will be attached here.)*
 
-* **Interactive Model Synthesis & Metric Scaling:** `[Video Placeholder: RGB-D Perception -> Scaled USD & Python Package]`
-* **Kinematic Fitting & State Estimation:** `[Video Placeholder: Joint Alignment & Removable Part States]`
+[PESG Generation Demo (MP4)](resources/pesg_all.mp4)
 
 ---
 
 ## Applications in Complex Perception–Action Loops
 * **Affordance & Functional Perception:** Reasoning over articulated parts, joint limits, and functional states (e.g., open vs. closed centrifuge configurations, removable caps, and container interiors). 
-  ![Affordance and Functional Perception on Articulated Centrifuge](open_centrifuge3.png)
+  ![Affordance and Functional Perception on Articulated Centrifuge](resources/centrifuge_results.png)
 * **Automated Object Grasping:** Zero-shot and task-aware grasp selection via CRAM object designators populated with automatically extracted grasp poses and attachment sites.
 * **Autonomous (Dis)Assembly:** Multi-step manipulation planning over removable parts, joint constraints, and state transitions (`reference` $\rightarrow$ `fitted` $\rightarrow$ `removed`).

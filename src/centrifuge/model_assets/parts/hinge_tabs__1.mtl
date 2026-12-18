@@ -1,0 +1,49 @@
+# Generated Material Library for compilation_20261217_171007/cuboid_closed_171008_348652
+
+# --- Structural/Physics Properties (Single Definition) ---
+newmtl StructuralMetadata
+X_material STEEL
+X_fragility_rate 0.0000
+X_absolute_fragility 0.0000
+X_density 7800.0000
+X_friction 0.5000
+X_restitution 0.1000
+X_transparency 1.0000
+
+# --- Aesthetic Properties (Four Definitions for Per-Side Color) ---
+newmtl OuterMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.792062 0.792062 0.792062
+d 0.65
+illum 4
+Kd 0.38039215686274508 0.43137254901960786 0.40000000000000002
+map_Kd hinge_tabs__1.png
+
+newmtl InnerMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.792062 0.792062 0.792062
+d 0.65
+illum 4
+Kd 0.38039215686274508 0.43137254901960786 0.40000000000000002
+map_Kd hinge_tabs__1.png
+
+newmtl TopMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.792062 0.792062 0.792062
+d 0.65
+illum 4
+Kd 0.38039215686274508 0.43137254901960786 0.40000000000000002
+map_Kd hinge_tabs__1.png
+
+newmtl BottomMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.792062 0.792062 0.792062
+d 0.65
+illum 4
+Kd 0.38039215686274508 0.43137254901960786 0.40000000000000002
+map_Kd hinge_tabs__1.png
+

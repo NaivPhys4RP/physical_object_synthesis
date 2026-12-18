@@ -1,0 +1,31 @@
+mtllib fine_marks__22.mtl
+o CuboidGenerator
+v -0.00225 0 0.000125
+v 0.00225 0 0.000125
+v 0.00225 0 -0.000125
+v -0.00225 0 -0.000125
+v -0.00225 0.00055 0.000125
+v 0.00225 0.00055 0.000125
+v 0.00225 0.00055 -0.000125
+v -0.00225 0.00055 -0.000125
+vt 0.25 0.25
+vt 0.25 0.75
+vt 0.75 0.75
+usemtl BottomMaterial
+s off
+f 1/3 4/3 3/3 2/3
+usemtl TopMaterial
+s off
+f 5/2 6/2 7/2 8/2
+usemtl OuterMaterial
+s off
+f 1/1 2/1 6/1 5/1
+usemtl OuterMaterial
+s off
+f 2/1 3/1 7/1 6/1
+usemtl OuterMaterial
+s off
+f 3/1 4/1 8/1 7/1
+usemtl OuterMaterial
+s off
+f 4/1 1/1 5/1 8/1

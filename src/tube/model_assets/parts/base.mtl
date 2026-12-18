@@ -1,0 +1,49 @@
+# Generated Material Library for compilation_20261217_164715/conical_closed_164715_492061
+
+# --- Structural/Physics Properties (Single Definition) ---
+newmtl StructuralMetadata
+X_material STEEL
+X_fragility_rate 0.0000
+X_absolute_fragility 0.0000
+X_density 7800.0000
+X_friction 0.5000
+X_restitution 0.1000
+X_transparency 1.0000
+
+# --- Aesthetic Properties (Four Definitions for Per-Side Color) ---
+newmtl OuterMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.890278 0.890278 0.890278
+d 0.95
+illum 4
+Kd 0.17254901960784313 0.074509803921568626 0.039215686274509803
+map_Kd base.png
+
+newmtl InnerMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.890278 0.890278 0.890278
+d 0.95
+illum 4
+Kd 0.17254901960784313 0.074509803921568626 0.039215686274509803
+map_Kd base.png
+
+newmtl TopMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.890278 0.890278 0.890278
+d 0.95
+illum 4
+Kd 0.17254901960784313 0.074509803921568626 0.039215686274509803
+map_Kd base.png
+
+newmtl BottomMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.890278 0.890278 0.890278
+d 0.95
+illum 4
+Kd 0.17254901960784313 0.074509803921568626 0.039215686274509803
+map_Kd base.png
+

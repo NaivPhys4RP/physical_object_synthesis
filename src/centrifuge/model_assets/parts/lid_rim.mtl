@@ -1,0 +1,49 @@
+# Generated Material Library for compilation_20261217_171007/conical_hollow_171008_318654
+
+# --- Structural/Physics Properties (Single Definition) ---
+newmtl StructuralMetadata
+X_material STEEL
+X_fragility_rate 0.0000
+X_absolute_fragility 0.0000
+X_density 7800.0000
+X_friction 0.5000
+X_restitution 0.1000
+X_transparency 1.0000
+
+# --- Aesthetic Properties (Four Definitions for Per-Side Color) ---
+newmtl OuterMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.859269 0.859269 0.859269
+d 0.7
+illum 4
+Kd 0.25490196078431371 0.29803921568627451 0.27843137254901962
+map_Kd lid_rim.png
+
+newmtl InnerMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.859269 0.859269 0.859269
+d 0.7
+illum 4
+Kd 0.25490196078431371 0.29803921568627451 0.27843137254901962
+map_Kd lid_rim.png
+
+newmtl TopMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.859269 0.859269 0.859269
+d 0.7
+illum 4
+Kd 0.25490196078431371 0.29803921568627451 0.27843137254901962
+map_Kd lid_rim.png
+
+newmtl BottomMaterial
+Ns 400.0000
+Ks 0.900000 0.900000 0.900000
+Ka 0.859269 0.859269 0.859269
+d 0.7
+illum 4
+Kd 0.25490196078431371 0.29803921568627451 0.27843137254901962
+map_Kd lid_rim.png
+
