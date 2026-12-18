@@ -35,7 +35,7 @@ physical_object_synthesis/
 *(Demo videos illustrating end-to-end model synthesis from RGB-D observations to CRAM-ready Python/USD packages will be attached here.)*
 
 ![PESG Generation Demo Image](resources/pesg_poster.png)
-![PESG Generation Demo Video](https://nc.uni-bremen.de/index.php/s/HrNQWXYYXwFSnti?dir=/&editing=false&openfile=true)
+[PESG Generation Demo Video](https://nc.uni-bremen.de/index.php/s/HrNQWXYYXwFSnti?dir=/&editing=false&openfile=true)
 
 ---
 
